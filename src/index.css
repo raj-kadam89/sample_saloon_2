@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-pearl: #FBF9F5;
+  --color-linen: #F2ECE3;
+  --color-emerald-deep: #12352B;
+  --color-emerald-soft: #1E4D3F;
+  --color-ink: #14241E;
+  --color-muted: #52615B;
+  --color-gold: #C69C6D;
+  --color-gold-light: #DFC097;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
